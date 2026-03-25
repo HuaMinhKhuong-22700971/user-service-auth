@@ -1,0 +1,5 @@
+Database connected successfully
+User & Identity Service is running on port 3001
+[0mPOST /register [32m201[0m 72.394 ms - 163[0m
+[0mPOST /register [33m409[0m 15.055 ms - 67[0m
+[0mPOST /register [33m409[0m 4.340 ms - 67[0m
